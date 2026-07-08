@@ -1,0 +1,2 @@
+# Python_Lecture_Materials
+Lumos/研究室での後輩等へのPython指導資料．日本語で記載
